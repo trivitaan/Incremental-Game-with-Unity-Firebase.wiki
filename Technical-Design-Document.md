@@ -1,5 +1,6 @@
 Content version history
 
+.
 |Time	        | Ver	| Author	| Changes/improvement       |
 ---------------------------------------------------------------------
 |02 – 10 – 2021	| 0.0	|Trivita A U	| Initial Document          |
