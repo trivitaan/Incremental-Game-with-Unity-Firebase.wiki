@@ -8,7 +8,8 @@ Game Incremental ini ditargetkan bagi pemain game casual yang sedang bersantai d
 
 1.2	 Project Scope
 
- Pada game ini tersedia beberapa fitur seperti : 
+ Pada game ini tersedia beberapa fitur seperti 
+ 
 •	Jumlah koin emas bertambah secara otomatis tiap detik
 •	Player dapat meningkatkan jumlah koin yang didapat dengan level – level achievement 
 •	Ketika layar diklik/tap jumlah koin dapat bertambah tanpa menunggu hitungan detik
